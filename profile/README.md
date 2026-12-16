@@ -1,70 +1,95 @@
-# Mariphony
+<p align="center">
+  <img src="assets/hero-banner.svg" alt="Mariphony — Open-Source Full-Stack Marine Bioacoustics & Ocean Sound Ecosystem" width="100%" />
+</p>
 
-**Open-source, physics-informed marine bioacoustics, ocean sound digital twin, conservation policy, and open hardware ecosystem.**
+<p align="center">
+  <img src="https://img.shields.io/badge/release-v0.1.1-0F0F12?style=flat-square&labelColor=09090B&color=38BDF8" alt="Release v0.1.1" />
+  <img src="https://img.shields.io/badge/license-Apache--2.0%20%2F%20CERN--OHL--S%20v2-0F0F12?style=flat-square&labelColor=09090B&color=A1A1AA" alt="License" />
+  <img src="https://img.shields.io/badge/standard-Ocean%20Sound%20EOV-0F0F12?style=flat-square&labelColor=09090B&color=38BDF8" alt="Ocean Sound EOV" />
+  <img src="https://img.shields.io/badge/ecosystem-8%20Repositories-0F0F12?style=flat-square&labelColor=09090B&color=F59E0B" alt="8 Repositories" />
+  <img src="https://img.shields.io/badge/CI-300%2B%20Tests%20Passing-0F0F12?style=flat-square&labelColor=09090B&color=10B981" alt="300+ Tests Passing" />
+</p>
 
-Mariphony unifies the full scientific pipeline of underwater acoustics—from open-source 4-channel hydrophone + 3-axis vector-sensor hardware and SI-unit seawater physics, to cloud-native Zarr/STAC archives with defense acoustic sanitization, physics-augmented AI, 20-year PCoD digital twins, multi-taxa regulatory rulebooks, and a unified minimalist scientific cockpit.
-
----
-
-## Ecosystem Architecture
-
-```mermaid
-flowchart TB
-    SPEC["mariphony-spec<br/>Universal Ocean Sound EOV · Ontology · CLI"]
-    HW["mariphony-hw<br/>Parametric CAD · JFET AFE · C11 Firmware · HIL"]
-    PHY["mariphony-physics (:8000)<br/>Mackenzie · Francois–Garrison · Particle Motion · Tank Modes"]
-    VLT["mariphony-vault (:8001)<br/>Zarr/STAC Archive · Defense Scrubber · Mystery Atlas"]
-    AI["mariphony-ai (:8002)<br/>PCEN SSL Foundation · 3-Stem Separator · Density · ONNX"]
-    TWN["mariphony-twin (:8003)<br/>Non-AIS Dark Fleet · Emerging Noise · PCoD · Food Web"]
-    PLC["mariphony-policy (:8004)<br/>Rulebook 2026.1 · Whale-Safe Routing · EIA · Reef Restoration"]
-    STD["mariphony-studio (:5173)<br/>Unified 5-Workspace Scientific Cockpit & Docker Orchestrator"]
-
-    SPEC --> HW & PHY & VLT & AI & TWN & PLC
-    HW --> VLT
-    PHY --> VLT & AI & TWN & PLC
-    VLT --> AI
-    PHY & VLT & AI & TWN & PLC <--> STD
-```
+<p align="center">
+  <strong>Mariphony</strong> is an open-source, SI-unit marine bioacoustics and ocean-sound engineering ecosystem built for reproducible research, real-time monitoring, and conservation policy. Across eight tightly typed repositories, it closes the critical gaps holding back underwater acoustics—from small-tank standing-wave artifacts, near-field particle motion (<code>kr &lt; 1</code>), and ocean-acidification absorption shifts, to defense-sanitized Zarr/STAC archives, physics-informed AI, non-AIS dark-fleet digital twins, 20-year PCoD population dynamics, multi-taxa regulatory routing, and sub-$250 4-channel vector-sensor hardware. Every model, API, firmware test, and visualization shares one verified scientific contract (<code>mariphony-spec</code>) and one live dark-mode cockpit (<code>mariphony-studio</code>).
+</p>
 
 ---
 
-## Visual Gallery
+## System Architecture
 
-### Unified Scientific Cockpit (`mariphony-studio`)
-
-| 3D Lab Tank Standing-Wave Calibrator (`:8000`) | 60fps Cloud-Native Sound Vault (`:8001`) |
-| :---: | :---: |
-| ![3D Tank Calibrator](https://raw.githubusercontent.com/Mariphony/mariphony-studio/main/docs/assets/physics-tank-3d.png) | ![Sound Vault Spectrogram](https://raw.githubusercontent.com/Mariphony/mariphony-studio/main/docs/assets/vault-spectrogram-atlas.png) |
-
-| AI Workbench: Posterior, Indices & 3-Stem Mixer (`:8002`) | Ocean Twin: Dark Fleet & 20-Year PCoD (`:8003`) |
-| :---: | :---: |
-| ![AI Workbench](https://raw.githubusercontent.com/Mariphony/mariphony-studio/main/docs/assets/ai-workbench.png) | ![Ocean Twin](https://raw.githubusercontent.com/Mariphony/mariphony-studio/main/docs/assets/twin-ocean-map.png) |
-
-| Policy & Routing: Multi-Taxa Matrix, Corridor & EIA (`:8004`) | Open Hardware: 4-Channel Node & 50-Byte Packet (`mariphony-hw`) |
-| :---: | :---: |
-| ![Policy & Routing](https://raw.githubusercontent.com/Mariphony/mariphony-studio/main/docs/assets/policy-routing.png) | ![Hardware Node Architecture](https://raw.githubusercontent.com/Mariphony/mariphony-hw/main/docs/assets/hardware_node_architecture.png) |
+<p align="center">
+  <img src="assets/ecosystem-architecture.svg" alt="Mariphony Ecosystem Architecture" width="100%" />
+</p>
 
 ---
 
-## The 8-Repository Ecosystem
+## Live Cockpit Showcase
 
-| Repository | Focus | Port / Target | Release |
-| :--- | :--- | :--- | :--- |
-| [**mariphony-spec**](https://github.com/Mariphony/mariphony-spec) | Universal Ocean Sound EOV schemas, `BIO/GEO/ANT` ontology, validation CLI | Python SDK / CLI | `v0.1.1` |
-| [**mariphony-physics**](https://github.com/Mariphony/mariphony-physics) | pH-aware seawater absorption, `kr < 1` particle motion, 3D tank calibrator | FastAPI `:8000` | `v0.1.1` |
-| [**mariphony-vault**](https://github.com/Mariphony/mariphony-vault) | Zarr/STAC spectrogram pyramids, `DEFENSE_SANITIZED` scrubber, mystery atlas | FastAPI `:8001` | `v0.1.1` |
-| [**mariphony-ai**](https://github.com/Mariphony/mariphony-ai) | Physics-augmented SSL foundation model, 3-stem separator, density, INT8 ONNX | FastAPI `:8002` | `v0.1.1` |
-| [**mariphony-twin**](https://github.com/Mariphony/mariphony-twin) | Non-AIS dark-fleet noise gap, deep-sea mining/wind footprints, PCoD, food web | FastAPI `:8003` | `v0.1.1` |
-| [**mariphony-policy**](https://github.com/Mariphony/mariphony-policy) | Multi-taxa Rulebook `2026.1`, whale-safe slowdown corridors, EIA, reef restoration | FastAPI `:8004` | `v0.1.1` |
-| [**mariphony-hw**](https://github.com/Mariphony/mariphony-hw) | Parametric OpenSCAD vessels, `<$250` 4-ch AFE/BOM, C11 firmware, HIL tools | Open Hardware / C11 | `v0.1.1` |
-| [**mariphony-studio**](https://github.com/Mariphony/mariphony-studio) | Unified 5-workspace scientific cockpit (React 19, Three.js, MapLibre, Deck.gl) | Web `:5173` / Docker | `v0.1.1` |
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Mariphony/mariphony-physics">
+        <img src="assets/demo-tank-3d.gif" alt="3D Tank Calibrator, Particle Motion & Acidification Demo" width="100%" />
+      </a>
+      <br />
+      <strong>Physics Workbench (<code>:8000</code>)</strong> — Live 3D Three.js standing-wave cavity calibration, <code>kr &lt; 1</code> near-field particle motion, and pH 8.1 → 7.7 seawater absorption.
+      <br />
+      <a href="https://github.com/Mariphony/mariphony-physics"><code>mariphony-physics</code> →</a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Mariphony/mariphony-vault">
+        <img src="assets/demo-vault-ai.gif" alt="Sound Vault Spectrogram, Defense Sanitizer & AI Workbench Demo" width="100%" />
+      </a>
+      <br />
+      <strong>Sound Vault (<code>:8001</code>) &amp; AI Workbench (<code>:8002</code>)</strong> — 60fps tiled spectrogram, <code>DEFENSE_SANITIZED</code> tonal scrubber, Gamma–Poisson density posterior, and 3-stem separation.
+      <br />
+      <a href="https://github.com/Mariphony/mariphony-vault"><code>mariphony-vault</code> →</a> &nbsp;·&nbsp; <a href="https://github.com/Mariphony/mariphony-ai"><code>mariphony-ai</code> →</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Mariphony/mariphony-twin">
+        <img src="assets/demo-twin-policy.gif" alt="Ocean Twin MapLibre & Policy Slowdown Corridor Demo" width="100%" />
+      </a>
+      <br />
+      <strong>Ocean Twin (<code>:8003</code>) &amp; Policy &amp; Routing (<code>:8004</code>)</strong> — Non-AIS dark-fleet maps, emerging mining footprints, 4-tier food-web cascades, Rulebook <code>2026.1</code>, and whale-safe corridors.
+      <br />
+      <a href="https://github.com/Mariphony/mariphony-twin"><code>mariphony-twin</code> →</a> &nbsp;·&nbsp; <a href="https://github.com/Mariphony/mariphony-policy"><code>mariphony-policy</code> →</a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Mariphony/mariphony-hw">
+        <img src="assets/telemetry-packet-50b.svg" alt="50-Byte Binary Satellite/LoRa Telemetry Packet Layout" width="100%" />
+        <img src="https://raw.githubusercontent.com/Mariphony/mariphony-hw/main/docs/assets/hardware_node_architecture.png" alt="4-Channel Vector Sensor Node Hardware Architecture" width="100%" />
+      </a>
+      <br />
+      <strong>Open Hardware (<code>&lt;$250</code> BOM)</strong> — Piezo hydrophone + 3-axis MEMS vector sensor, OpenSCAD pressure vessels, C11 INT8 edge firmware, and byte-exact 50-byte CRC-16 telemetry.
+      <br />
+      <a href="https://github.com/Mariphony/mariphony-hw"><code>mariphony-hw</code> →</a>
+    </td>
+  </tr>
+</table>
 
 ---
 
-## Quickstart (`v0.1.1`)
+## Ecosystem Navigation
+
+| Repository | Gap Solved | Port / Interface | Key Physics & Tech | Documentation |
+| :--- | :--- | :--- | :--- | :--- |
+| [**mariphony-spec**](https://github.com/Mariphony/mariphony-spec) | Fragmented, uncalibrated pressure-only formats | Python SDK / CLI | Pydantic v2, Ocean Sound EOV, `BIO/GEO/ANT`, `BIO.MYSTERY.*` | [README](https://github.com/Mariphony/mariphony-spec#readme) |
+| [**mariphony-physics**](https://github.com/Mariphony/mariphony-physics) | Tank standing waves, `kr < 1` motion & pH transparency | FastAPI `:8000` | Mackenzie 1981, Francois–Garrison 1982, Three.js cavity modes | [README](https://github.com/Mariphony/mariphony-physics#readme) |
+| [**mariphony-vault**](https://github.com/Mariphony/mariphony-vault) | Offline monolithic WAVs & defense tonal sensitivity | FastAPI `:8001` | Zarr/STAC pyramids, zero-phase IIR notch scrubber, SQLAlchemy | [README](https://github.com/Mariphony/mariphony-vault#readme) |
+| [**mariphony-ai**](https://github.com/Mariphony/mariphony-ai) | Domain-fragile bioacoustic ML & biased indices | FastAPI `:8002` | PCEN SSL autoencoder, 3-stem separator, Wenz/Nystuen, INT8 ONNX | [README](https://github.com/Mariphony/mariphony-ai#readme) |
+| [**mariphony-twin**](https://github.com/Mariphony/mariphony-twin) | Unmapped dark fleets & single-stressor blind spots | FastAPI `:8003` | Non-AIS noise gaps, deep-sea mining, 20-yr PCoD, Lotka–Volterra | [README](https://github.com/Mariphony/mariphony-twin#readme) |
+| [**mariphony-policy**](https://github.com/Mariphony/mariphony-policy) | Pressure-only mammal rules & manual EIA drafting | FastAPI `:8004` | Rulebook `2026.1` (8 taxa), Ross/MacGillivray routing, Jinja2 EIA | [README](https://github.com/Mariphony/mariphony-policy#readme) |
+| [**mariphony-hw**](https://github.com/Mariphony/mariphony-hw) | High-cost recorders lacking vector sensing & edge alerts | Open Hardware / C11 | OpenSCAD vessels, SPICE JFET AFE, C11 `ctest`, 50B LoRa/Iridium | [README](https://github.com/Mariphony/mariphony-hw#readme) |
+| [**mariphony-studio**](https://github.com/Mariphony/mariphony-studio) | Disconnected scripts, GIS tools, and static plots | Web `:5173` / Docker | React 19, Three.js, MapLibre GL, Deck.gl, ECharts 6, Web Audio | [README](https://github.com/Mariphony/mariphony-studio#readme) |
+
+---
+
+## 3-Command Quickstart
 
 ```bash
-# Clone the studio orchestrator alongside the sibling service repositories
 git clone https://github.com/Mariphony/mariphony-studio.git
 cd mariphony-studio
 docker compose up --build
@@ -74,12 +99,8 @@ docker compose up --build
 
 ## Core Scientific Foundation
 
-- **Ocean Sound EOV & Soundscapes:** Tyack et al. (2023), *Ocean Sound Essential Ocean Variable Implementation Plan*, IQOE/SCOR/POGO (https://doi.org/10.5281/zenodo.10067187); Duarte et al. (2021), *Science*, 371(6529), eaba4658 (https://doi.org/10.1126/science.aba4658).
-- **Seawater Physics & Acidification:** Mackenzie (1981), *JASA*, 70(3), 807–812 (https://doi.org/10.1121/1.386920); Francois & Garrison (1982), *JASA*, 72(3), 896–907 (https://doi.org/10.1121/1.388170) & 72(6), 1879–1890 (https://doi.org/10.1121/1.388673); Hester et al. (2008), *GRL*, 35(19), L19601 (https://doi.org/10.1029/2008GL034913).
-- **Particle Motion & Tank Calibration:** Nedelec et al. (2016), *Methods Ecol. Evol.*, 7(7), 836–842 (https://doi.org/10.1111/2041-210X.12544); Popper & Hawkins (2018), *JASA*, 143(1), 470–488 (https://doi.org/10.1121/1.5021594); Rogers et al. (2016), *Effects of Noise on Aquatic Life II*, Springer (https://doi.org/10.1007/978-1-4939-2981-8_115).
-- **Archives, AI, Density & Meteorology:** Parsons et al. (2022), *Front. Ecol. Evol.*, 10, 810156 (https://doi.org/10.3389/fevo.2022.810156); Lostanlen et al. (2019), *IEEE SPL*, 26(1), 39–43 (https://doi.org/10.1109/LSP.2018.2878620); Marques et al. (2013), *Biol. Rev.*, 88(2), 287–309 (https://doi.org/10.1111/brv.12001); Wenz (1962), *JASA*, 34(12), 1936–1956 (https://doi.org/10.1121/1.1909155); Nystuen (1986), *JASA*, 79(4), 972–982 (https://doi.org/10.1121/1.393695).
-- **Digital Twin, Policy & Restoration:** Williams et al. (2022), *Science*, 377(6602), 157–158 (https://doi.org/10.1126/science.abo2804); Pirotta et al. (2018), *Ecol. Evol.*, 8(19), 9934–9946 (https://doi.org/10.1002/ece3.4458); Southall et al. (2019), *Aquatic Mammals*, 45(2), 125–232 (https://doi.org/10.1578/AM.45.2.2019.125); MacGillivray et al. (2019), *JASA*, 146(1), 340–351 (https://doi.org/10.1121/1.5116140); Gordon et al. (2019), *Nature Communications*, 10(1), 5414 (https://doi.org/10.1038/s41467-019-13186-2).
-
-## License
-
-Software across Mariphony is licensed under **Apache-2.0**; open hardware designs in `mariphony-hw` (`cad/`, `electronics/`) are licensed under **CERN-OHL-S v2**.
+- **Tyack et al. (2023)** — *Ocean Sound Essential Ocean Variable Implementation Plan*, IQOE / SCOR / POGO, Zenodo. https://doi.org/10.5281/zenodo.10067187
+- **Duarte et al. (2021)** — The soundscape of the Anthropocene ocean. *Science*, 371(6529), eaba4658. https://doi.org/10.1126/science.aba4658
+- **Nedelec et al. (2016)** — Particle motion: the missing link in underwater acoustic ecology. *Methods in Ecology and Evolution*, 7(7), 836–842. https://doi.org/10.1111/2041-210X.12544
+- **Hester et al. (2008)** — Unanticipated consequences of ocean acidification: A noisier ocean at lower pH. *Geophysical Research Letters*, 35(19), L19601. https://doi.org/10.1029/2008GL034913
+- **Williams et al. (2022)** — Noise from deep-sea mining may span vast ocean areas. *Science*, 377(6602), 157–158. https://doi.org/10.1126/science.abo2804
