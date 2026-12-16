@@ -1,0 +1,46 @@
+name: Bug Report
+description: Report a bug in any Mariphony repository (physics, schemas, vault, AI, twin, policy, firmware, or studio)
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting a bug in the Mariphony ecosystem. Please provide exact versions and reproduction details.
+  - type: dropdown
+    id: repository
+    attributes:
+      label: Affected Repository
+      options:
+        - mariphony-spec
+        - mariphony-physics
+        - mariphony-vault
+        - mariphony-ai
+        - mariphony-twin
+        - mariphony-policy
+        - mariphony-hw
+        - mariphony-studio
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: Describe the Bug
+      description: Clear summary of what happened vs. expected physical, mathematical, or software behavior.
+    validations:
+      required: true
+  - type: textarea
+    id: repro
+    attributes:
+      label: Steps to Reproduce
+      description: Minimal code snippet, CLI command, API payload, or firmware build flags.
+      render: bash
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Version / Commit & Environment
+      placeholder: "e.g., v0.2.0, Python 3.12, Ubuntu 24.04 / Windows 11"
+    validations:
+      required: true

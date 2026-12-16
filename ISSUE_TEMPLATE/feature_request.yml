@@ -1,0 +1,39 @@
+name: Feature Request
+description: Propose a new scientific capability, dataset connector, acoustic solver, hardware revision, or cockpit feature
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: dropdown
+    id: repository
+    attributes:
+      label: Target Repository
+      options:
+        - mariphony-spec
+        - mariphony-physics
+        - mariphony-vault
+        - mariphony-ai
+        - mariphony-twin
+        - mariphony-policy
+        - mariphony-hw
+        - mariphony-studio
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: Scientific or Engineering Problem Solved
+      description: Describe the marine bioacoustics or ocean engineering gap this feature addresses.
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed Design / API / Schema
+      description: Outline proposed equations, Pydantic schemas, endpoints, CLI flags, or hardware changes.
+    validations:
+      required: true
+  - type: textarea
+    id: references
+    attributes:
+      label: Peer-Reviewed References / Standards (Optional)
+      description: Provide DOIs or standards (e.g., ISO 18405, NMFS, JASA) supporting the proposed method.

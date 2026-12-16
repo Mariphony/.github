@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="profile/assets/hero-banner.svg" alt="Mariphony — Open-Source Full-Stack Marine Bioacoustics & Ocean Sound Research Platform" width="100%" />
+  <img src="./assets/hero-banner.svg" alt="Mariphony — Open-Source Full-Stack Marine Bioacoustics & Ocean Sound Research Platform" width="100%" />
 </p>
 
 <p align="center">
@@ -15,7 +15,7 @@
 ---
 
 <p align="center">
-  <img src="profile/assets/ecosystem-architecture.svg" alt="Mariphony v0.2.0 8-Repository Ecosystem Architecture" width="100%" />
+  <img src="./assets/ecosystem-architecture.svg" alt="Mariphony v0.2.0 8-Repository Ecosystem Architecture" width="100%" />
 </p>
 
 ---
@@ -26,14 +26,14 @@
   <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/Mariphony/mariphony-physics">
-        <img src="profile/assets/demo-tank-and-raytrace.gif" alt="3D Tank Calibrator and 2D Gaussian Beam Ray Tracer" width="100%" />
+        <img src="./assets/demo-tank-and-raytrace.gif" alt="3D Tank Calibrator and 2D Gaussian Beam Ray Tracer" width="100%" />
       </a>
       <br />
       <strong>Physics Engine (<code>:8000</code>)</strong> — 3D laboratory tank standing-wave calibrator, near-field <code>kr &lt; 1</code> particle motion, pH-aware Francois–Garrison absorption, and 2D Gaussian-beam ray tracing (<em>Jensen et al., 2011</em>).
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/Mariphony/mariphony-ai">
-        <img src="profile/assets/demo-vault-and-ai.gif" alt="Sound Vault HMD and AI Workbench Calibrated OOD" width="100%" />
+        <img src="./assets/demo-vault-and-ai.gif" alt="Sound Vault HMD and AI Workbench Calibrated OOD" width="100%" />
       </a>
       <br />
       <strong>Sound Vault (<code>:8001</code>) &amp; AI (<code>:8002</code>)</strong> — Cloud-native Zarr/HMD spectra, 5 public ocean archive connectors, Temperature-Scaled + MC-Dropout <code>is_ood_mystery</code> inference, and 3-stem SI-SDR separation.
@@ -42,14 +42,14 @@
   <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/Mariphony/mariphony-twin">
-        <img src="profile/assets/demo-twin-and-policy.gif" alt="Ocean Twin MapLibre, Sobol Sensitivity, and NMFS 2024 Policy" width="100%" />
+        <img src="./assets/demo-twin-and-policy.gif" alt="Ocean Twin MapLibre, Sobol Sensitivity, and NMFS 2024 Policy" width="100%" />
       </a>
       <br />
       <strong>Ocean Twin (<code>:8003</code>) &amp; Policy (<code>:8004</code>)</strong> — Non-AIS dark-fleet mapping, ray-traced noise footprints, PCoD Sobol sensitivity (<code>S_i</code> / <code>S_Ti</code>), NMFS (2024) v3.0 &amp; Southall (2019) weighted <code>SEL_24h</code>, and whale-safe slowdowns.
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/Mariphony/mariphony-hw">
-        <img src="https://raw.githubusercontent.com/Mariphony/mariphony-hw/main/docs/assets/telemetry-packet-50b.svg" alt="Mariphony 50-Byte Binary Telemetry Packet and Open Hardware" width="100%" />
+        <img src="./assets/telemetry-packet-50b.svg" alt="Mariphony 50-Byte Binary Telemetry Packet and Open Hardware" width="100%" />
       </a>
       <br />
       <strong>Open Hardware (<code>mariphony-hw</code>)</strong> — KiCad 8 schematic &amp; PCB (<code>&lt;$250</code> 4-ch hydrophone + 3-axis MEMS vector sensor), OpenSCAD pressure vessels, C11 DMA HAL + 50-byte CRC-16 packet, and JCGM 100:2008 GUM calibration.
