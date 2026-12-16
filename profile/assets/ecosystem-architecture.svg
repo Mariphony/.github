@@ -1,137 +1,87 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 520" width="1200" height="520" role="img" aria-label="Mariphony Ecosystem Architecture Diagram">
-  <defs>
-    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
-      <path d="M 0 1 L 10 5 L 0 9 z" fill="#71717A" />
-    </marker>
-    <marker id="arrow-cyan" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
-      <path d="M 0 1 L 10 5 L 0 9 z" fill="#38BDF8" />
-    </marker>
-  </defs>
-
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 520" width="1200" height="520" role="img" aria-label="Mariphony v0.2.0 8-Repository Ecosystem Architecture">
   <rect width="1200" height="520" fill="#09090B" />
-  <rect x="0.5" y="0.5" width="1199" height="519" fill="none" stroke="#27272A" />
+  <rect x="16" y="16" width="1168" height="488" rx="6" fill="#0F0F12" stroke="#27272A" stroke-width="1.2" />
+  <text x="40" y="50" fill="#FAFAFA" font-family="Inter, Segoe UI, sans-serif" font-size="16" font-weight="700" letter-spacing="0.5">MARIPHONY v0.2.0 — END-TO-END RESEARCH ARCHITECTURE</text>
+  <text x="40" y="70" fill="#A1A1AA" font-family="ui-monospace, Consolas, monospace" font-size="11">HARDWARE SENSORS → ISO 18405 / HMD SPEC → 5 FASTAPI MICROSERVICES → UNIFIED SCIENTIFIC COCKPIT</text>
 
-  <!-- Header -->
-  <text x="36" y="42" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#71717A" letter-spacing="1.6">SYSTEM ARCHITECTURE · END-TO-END OCEAN SOUND PIPELINE</text>
-
-  <!-- Tier Labels -->
-  <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" fill="#71717A" letter-spacing="1.2">
-    <text x="36" y="80">01 · EDGE SENSING</text>
-    <text x="276" y="80">02 · DATA CONTRACT</text>
-    <text x="536" y="80">03 · SCIENTIFIC MICROSERVICES (FASTAPI)</text>
-    <text x="956" y="80">04 · COCKPIT</text>
+  <!-- Connector arrows -->
+  <g stroke="#38BDF8" stroke-width="1.5" fill="none" opacity="0.75">
+    <!-- HW -> SPEC -->
+    <line x1="230" y1="260" x2="278" y2="260" />
+    <!-- SPEC -> 5 services -->
+    <path d="M 480 260 L 520 260 M 520 132 L 520 436" />
+    <line x1="520" y1="132" x2="552" y2="132" />
+    <line x1="520" y1="208" x2="552" y2="208" />
+    <line x1="520" y1="284" x2="552" y2="284" />
+    <line x1="520" y1="360" x2="552" y2="360" />
+    <line x1="520" y1="436" x2="552" y2="436" />
+  </g>
+  <g stroke="#F59E0B" stroke-width="1.5" fill="none" opacity="0.75">
+    <!-- 5 services -> STUDIO -->
+    <line x1="872" y1="132" x2="908" y2="132" />
+    <line x1="872" y1="208" x2="908" y2="208" />
+    <line x1="872" y1="284" x2="908" y2="284" />
+    <line x1="872" y1="360" x2="908" y2="360" />
+    <line x1="872" y1="436" x2="908" y2="436" />
+    <path d="M 908 132 L 908 436 M 908 260 L 948 260" />
   </g>
 
-  <!-- 01: mariphony-hw -->
+  <!-- Column 1: mariphony-hw -->
+  <rect x="40" y="168" width="190" height="184" rx="6" fill="#18181B" stroke="#10B981" stroke-width="1.3" />
+  <text x="56" y="196" fill="#10B981" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700">OPEN HARDWARE</text>
+  <text x="56" y="218" fill="#FAFAFA" font-family="Inter, Segoe UI, sans-serif" font-size="15" font-weight="700">mariphony-hw</text>
+  <text x="56" y="242" fill="#A1A1AA" font-family="Inter, Segoe UI, sans-serif" font-size="11.5">• 4-Ch Hydro + Vector</text>
+  <text x="56" y="262" fill="#A1A1AA" font-family="Inter, Segoe UI, sans-serif" font-size="11.5">• KiCad 8 PCB + BOM</text>
+  <text x="56" y="282" fill="#A1A1AA" font-family="Inter, Segoe UI, sans-serif" font-size="11.5">• C11 DMA HAL + 50B</text>
+  <text x="56" y="302" fill="#A1A1AA" font-family="Inter, Segoe UI, sans-serif" font-size="11.5">• JCGM 100:2008 GUM</text>
+  <text x="56" y="334" fill="#71717A" font-family="ui-monospace, Consolas, monospace" font-size="10">CERN-OHL-S v2 / Apache</text>
+
+  <!-- Column 2: mariphony-spec -->
+  <rect x="278" y="168" width="202" height="184" rx="6" fill="#18181B" stroke="#38BDF8" stroke-width="1.3" />
+  <text x="294" y="196" fill="#38BDF8" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700">FOUNDATION SPEC</text>
+  <text x="294" y="218" fill="#FAFAFA" font-family="Inter, Segoe UI, sans-serif" font-size="15" font-weight="700">mariphony-spec</text>
+  <text x="294" y="242" fill="#A1A1AA" font-family="Inter, Segoe UI, sans-serif" font-size="11.5">• Ocean Sound EOV v2</text>
+  <text x="294" y="262" fill="#A1A1AA" font-family="Inter, Segoe UI, sans-serif" font-size="11.5">• ISO 18405:2017 Units</text>
+  <text x="294" y="282" fill="#A1A1AA" font-family="Inter, Segoe UI, sans-serif" font-size="11.5">• HMD SoundCoop Schema</text>
+  <text x="294" y="302" fill="#A1A1AA" font-family="Inter, Segoe UI, sans-serif" font-size="11.5">• BIO/GEO/ANT Ontology</text>
+  <text x="294" y="334" fill="#71717A" font-family="ui-monospace, Consolas, monospace" font-size="10">100% branch coverage</text>
+
+  <!-- Column 3: 5 FastAPI services -->
   <g>
-    <rect x="36" y="98" width="204" height="378" rx="6" fill="#0F0F12" stroke="#10B981" stroke-width="1.4" />
-    <text x="54" y="130" font-family="Inter, sans-serif" font-size="15" font-weight="700" fill="#FAFAFA">mariphony-hw</text>
-    <text x="54" y="150" font-family="ui-monospace, monospace" font-size="10.5" fill="#10B981">OPEN HARDWARE · &lt;$250</text>
-    <line x1="54" y1="166" x2="222" y2="166" stroke="#27272A" />
-    <g font-family="ui-monospace, monospace" font-size="11" fill="#A1A1AA">
-      <text x="54" y="192">• Piezo Hydrophone (P)</text>
-      <text x="54" y="216">• 3-Axis MEMS (Vx,Vy,Vz)</text>
-      <text x="54" y="240">• Geophone + PPS Sync</text>
-      <text x="54" y="264">• JFET AFE + 24-bit ADC</text>
-      <text x="54" y="288">• OpenSCAD Depth CAD</text>
-      <text x="54" y="312">• C11 INT8 Edge-AI</text>
-    </g>
-    <rect x="54" y="346" width="168" height="48" rx="4" fill="#141418" stroke="#27272A" />
-    <text x="138" y="366" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10.5" fill="#F59E0B">50-BYTE BINARY PACKET</text>
-    <text x="138" y="383" text-anchor="middle" font-family="ui-monospace, monospace" font-size="9.5" fill="#71717A">LoRa / Iridium · CRC-16</text>
+    <rect x="552" y="102" width="320" height="60" rx="6" fill="#18181B" stroke="#38BDF8" stroke-width="1.1" />
+    <text x="568" y="125" fill="#FAFAFA" font-family="Inter, Segoe UI, sans-serif" font-size="14" font-weight="700">mariphony-physics</text>
+    <text x="856" y="125" fill="#38BDF8" text-anchor="end" font-family="ui-monospace, Consolas, monospace" font-size="11.5">:8000</text>
+    <text x="568" y="146" fill="#A1A1AA" font-family="Inter, Segoe UI, sans-serif" font-size="11.2">2D Gaussian Beam Ray Tracer · Pekeris Modes · Tank · pH</text>
 
-    <rect x="54" y="408" width="168" height="48" rx="4" fill="#141418" stroke="#27272A" />
-    <text x="138" y="428" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10.5" fill="#38BDF8">HIL CALIBRATION</text>
-    <text x="138" y="445" text-anchor="middle" font-family="ui-monospace, monospace" font-size="9.5" fill="#71717A">SensorHardwareMetadata</text>
+    <rect x="552" y="178" width="320" height="60" rx="6" fill="#18181B" stroke="#F59E0B" stroke-width="1.1" />
+    <text x="568" y="201" fill="#FAFAFA" font-family="Inter, Segoe UI, sans-serif" font-size="14" font-weight="700">mariphony-vault</text>
+    <text x="856" y="201" fill="#F59E0B" text-anchor="end" font-family="ui-monospace, Consolas, monospace" font-size="11.5">:8001</text>
+    <text x="568" y="222" fill="#A1A1AA" font-family="Inter, Segoe UI, sans-serif" font-size="11.2">Zarr/STAC · HMD Converter · 5 Open Connectors · Sanitizer</text>
+
+    <rect x="552" y="254" width="320" height="60" rx="6" fill="#18181B" stroke="#A78BFA" stroke-width="1.1" />
+    <text x="568" y="277" fill="#FAFAFA" font-family="Inter, Segoe UI, sans-serif" font-size="14" font-weight="700">mariphony-ai</text>
+    <text x="856" y="277" fill="#A78BFA" text-anchor="end" font-family="ui-monospace, Consolas, monospace" font-size="11.5">:8002</text>
+    <text x="568" y="298" fill="#A1A1AA" font-family="Inter, Segoe UI, sans-serif" font-size="11.2">SSL MAE · Temp. Scaling + MC-Dropout OOD · SI-SDR · ONNX</text>
+
+    <rect x="552" y="330" width="320" height="60" rx="6" fill="#18181B" stroke="#F59E0B" stroke-width="1.1" />
+    <text x="568" y="353" fill="#FAFAFA" font-family="Inter, Segoe UI, sans-serif" font-size="14" font-weight="700">mariphony-twin</text>
+    <text x="856" y="353" fill="#F59E0B" text-anchor="end" font-family="ui-monospace, Consolas, monospace" font-size="11.5">:8003</text>
+    <text x="568" y="374" fill="#A1A1AA" font-family="Inter, Segoe UI, sans-serif" font-size="11.2">AIS Ingest · Ray-Traced Footprints · PCoD + Sobol S_i/S_Ti</text>
+
+    <rect x="552" y="406" width="320" height="60" rx="6" fill="#18181B" stroke="#F43F5E" stroke-width="1.1" />
+    <text x="568" y="429" fill="#FAFAFA" font-family="Inter, Segoe UI, sans-serif" font-size="14" font-weight="700">mariphony-policy</text>
+    <text x="856" y="429" fill="#F43F5E" text-anchor="end" font-family="ui-monospace, Consolas, monospace" font-size="11.5">:8004</text>
+    <text x="568" y="450" fill="#A1A1AA" font-family="Inter, Segoe UI, sans-serif" font-size="11.2">NMFS 2024 v3.0 &amp; Southall 2019 · Slowdown · EIA · BACI</text>
   </g>
 
-  <!-- 02: mariphony-spec -->
-  <g>
-    <rect x="276" y="98" width="216" height="378" rx="6" fill="#0F0F12" stroke="#38BDF8" stroke-width="1.4" />
-    <text x="294" y="130" font-family="Inter, sans-serif" font-size="15" font-weight="700" fill="#FAFAFA">mariphony-spec</text>
-    <text x="294" y="150" font-family="ui-monospace, monospace" font-size="10.5" fill="#38BDF8">OCEAN SOUND EOV</text>
-    <line x1="294" y1="166" x2="474" y2="166" stroke="#27272A" />
-    <g font-family="ui-monospace, monospace" font-size="11" fill="#A1A1AA">
-      <text x="294" y="194">• Pydantic v2 Schemas</text>
-      <text x="294" y="218">• Strict SI Units</text>
-      <text x="294" y="242">• CalibrationCurve</text>
-      <text x="294" y="266">• LabTankMetadata</text>
-      <text x="294" y="290">• MultiModalSync (eDNA)</text>
-      <text x="294" y="314">• BIO / GEO / ANT</text>
-      <text x="294" y="338">• BIO.MYSTERY.* Atlas</text>
-      <text x="294" y="362">• Validation CLI</text>
-    </g>
-    <rect x="294" y="396" width="180" height="60" rx="4" fill="#141418" stroke="#27272A" />
-    <text x="384" y="420" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10.5" fill="#FAFAFA">100% TEST COVERAGE</text>
-    <text x="384" y="438" text-anchor="middle" font-family="ui-monospace, monospace" font-size="9.5" fill="#71717A">179 schema &amp; ontology tests</text>
-  </g>
-
-  <!-- 03: Five FastAPI Services -->
-  <g>
-    <!-- physics :8000 -->
-    <rect x="536" y="98" width="376" height="66" rx="6" fill="#0F0F12" stroke="#38BDF8" stroke-width="1.2" />
-    <text x="554" y="123" font-family="Inter, sans-serif" font-size="14" font-weight="700" fill="#FAFAFA">mariphony-physics</text>
-    <text x="894" y="123" text-anchor="end" font-family="ui-monospace, monospace" font-size="11" fill="#38BDF8">:8000</text>
-    <text x="554" y="146" font-family="ui-monospace, monospace" font-size="10.5" fill="#A1A1AA">Mackenzie · Francois–Garrison (pH) · kr&lt;1 Motion · Tank Modes</text>
-
-    <!-- vault :8001 -->
-    <rect x="536" y="176" width="376" height="66" rx="6" fill="#0F0F12" stroke="#38BDF8" stroke-width="1.2" />
-    <text x="554" y="201" font-family="Inter, sans-serif" font-size="14" font-weight="700" fill="#FAFAFA">mariphony-vault</text>
-    <text x="894" y="201" text-anchor="end" font-family="ui-monospace, monospace" font-size="11" fill="#38BDF8">:8001</text>
-    <text x="554" y="224" font-family="ui-monospace, monospace" font-size="10.5" fill="#A1A1AA">Zarr/STAC Pyramids · DEFENSE_SANITIZED · Mystery Atlas</text>
-
-    <!-- ai :8002 -->
-    <rect x="536" y="254" width="376" height="66" rx="6" fill="#0F0F12" stroke="#A78BFA" stroke-width="1.2" />
-    <text x="554" y="279" font-family="Inter, sans-serif" font-size="14" font-weight="700" fill="#FAFAFA">mariphony-ai</text>
-    <text x="894" y="279" text-anchor="end" font-family="ui-monospace, monospace" font-size="11" fill="#A78BFA">:8002</text>
-    <text x="554" y="302" font-family="ui-monospace, monospace" font-size="10.5" fill="#A1A1AA">PCEN SSL · 3-Stem Separator · Gamma–Poisson · INT8 ONNX</text>
-
-    <!-- twin :8003 -->
-    <rect x="536" y="332" width="376" height="66" rx="6" fill="#0F0F12" stroke="#F59E0B" stroke-width="1.2" />
-    <text x="554" y="357" font-family="Inter, sans-serif" font-size="14" font-weight="700" fill="#FAFAFA">mariphony-twin</text>
-    <text x="894" y="357" text-anchor="end" font-family="ui-monospace, monospace" font-size="11" fill="#F59E0B">:8003</text>
-    <text x="554" y="380" font-family="ui-monospace, monospace" font-size="10.5" fill="#A1A1AA">Non-AIS Dark Fleet · Mining/Wind · 20-yr PCoD · Food Web</text>
-
-    <!-- policy :8004 -->
-    <rect x="536" y="410" width="376" height="66" rx="6" fill="#0F0F12" stroke="#F43F5E" stroke-width="1.2" />
-    <text x="554" y="435" font-family="Inter, sans-serif" font-size="14" font-weight="700" fill="#FAFAFA">mariphony-policy</text>
-    <text x="894" y="435" text-anchor="end" font-family="ui-monospace, monospace" font-size="11" fill="#F43F5E">:8004</text>
-    <text x="554" y="458" font-family="ui-monospace, monospace" font-size="10.5" fill="#A1A1AA">Rulebook 2026.1 (8 Taxa) · Whale-Safe Routing · EIA · Reefs</text>
-  </g>
-
-  <!-- 04: mariphony-studio -->
-  <g>
-    <rect x="956" y="98" width="208" height="378" rx="6" fill="#0F0F12" stroke="#FAFAFA" stroke-width="1.4" />
-    <text x="974" y="130" font-family="Inter, sans-serif" font-size="15" font-weight="700" fill="#FAFAFA">mariphony-studio</text>
-    <text x="974" y="150" font-family="ui-monospace, monospace" font-size="10.5" fill="#10B981">WEB COCKPIT · :5173</text>
-    <line x1="974" y1="166" x2="1146" y2="166" stroke="#27272A" />
-    <g font-family="ui-monospace, monospace" font-size="11" fill="#A1A1AA">
-      <text x="974" y="194">• React 19 + TypeScript</text>
-      <text x="974" y="218">• Three.js 3D Cavity</text>
-      <text x="974" y="242">• 60fps Canvas Spec</text>
-      <text x="974" y="266">• MapLibre + Deck.gl</text>
-      <text x="974" y="290">• ECharts 6 Analytics</text>
-      <text x="974" y="314">• Web Audio 3-Stem</text>
-      <text x="974" y="338">• Docker Orchestrator</text>
-    </g>
-    <rect x="974" y="396" width="172" height="60" rx="4" fill="#141418" stroke="#27272A" />
-    <text x="1060" y="420" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10.5" fill="#10B981">● PHY ● VLT ● AI ● TWN ● PLC</text>
-    <text x="1060" y="438" text-anchor="middle" font-family="ui-monospace, monospace" font-size="9.5" fill="#71717A">Live health + local fallback</text>
-  </g>
-
-  <!-- Connectors -->
-  <g fill="none" stroke-width="1.5">
-    <line x1="240" y1="287" x2="274" y2="287" stroke="#38BDF8" marker-end="url(#arrow-cyan)" />
-    <path d="M 492 287 L 514 287 L 514 131 L 534 131" stroke="#71717A" marker-end="url(#arrow)" />
-    <path d="M 514 209 L 534 209" stroke="#71717A" marker-end="url(#arrow)" />
-    <path d="M 514 287 L 534 287" stroke="#71717A" marker-end="url(#arrow)" />
-    <path d="M 514 287 L 514 365 L 534 365" stroke="#71717A" marker-end="url(#arrow)" />
-    <path d="M 514 365 L 514 443 L 534 443" stroke="#71717A" marker-end="url(#arrow)" />
-
-    <path d="M 912 131 L 934 131 L 934 287 L 954 287" stroke="#38BDF8" marker-end="url(#arrow-cyan)" />
-    <path d="M 912 209 L 934 209" stroke="#38BDF8" />
-    <path d="M 912 287 L 934 287" stroke="#38BDF8" />
-    <path d="M 912 365 L 934 365 L 934 287" stroke="#38BDF8" />
-    <path d="M 912 443 L 934 443 L 934 365" stroke="#38BDF8" />
-  </g>
+  <!-- Column 4: mariphony-studio -->
+  <rect x="948" y="156" width="212" height="208" rx="6" fill="#18181B" stroke="#FAFAFA" stroke-width="1.3" />
+  <text x="964" y="184" fill="#38BDF8" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700">SCIENTIFIC COCKPIT</text>
+  <text x="964" y="206" fill="#FAFAFA" font-family="Inter, Segoe UI, sans-serif" font-size="15.5" font-weight="700">mariphony-studio</text>
+  <text x="964" y="226" fill="#F59E0B" font-family="ui-monospace, Consolas, monospace" font-size="11.5">:5173 · React + Three.js</text>
+  <text x="964" y="254" fill="#A1A1AA" font-family="Inter, Segoe UI, sans-serif" font-size="11.5">• 3D Tank + 2D Ray Trace</text>
+  <text x="964" y="274" fill="#A1A1AA" font-family="Inter, Segoe UI, sans-serif" font-size="11.5">• HMD + Zarr Spectrogram</text>
+  <text x="964" y="294" fill="#A1A1AA" font-family="Inter, Segoe UI, sans-serif" font-size="11.5">• Calibrated OOD + 3-Stem</text>
+  <text x="964" y="314" fill="#A1A1AA" font-family="Inter, Segoe UI, sans-serif" font-size="11.5">• MapLibre + Sobol + NMFS</text>
+  <text x="964" y="346" fill="#71717A" font-family="ui-monospace, Consolas, monospace" font-size="10">docker compose up</text>
 </svg>
