@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-label="Mariphony Organization Avatar">
+  <!-- Obsidian canvas -->
+  <rect width="512" height="512" fill="#09090B" />
+
+  <!-- Subtle dark instrument dial disc (safe inside circular GitHub crop) -->
+  <circle cx="256" cy="256" r="224" fill="#0F0F12" stroke="#27272A" stroke-width="3" />
+
+  <!-- Subtle crosshairs (sonar / vector sensor axes) -->
+  <g stroke="#27272A" stroke-width="2" opacity="0.85">
+    <line x1="256" y1="54" x2="256" y2="458" />
+    <line x1="54" y1="256" x2="458" y2="256" />
+  </g>
+
+  <!-- Concentric acoustic pressure wave rings (ice-cyan #38BDF8) -->
+  <circle cx="256" cy="256" r="180" fill="none" stroke="#38BDF8" stroke-width="2.5" opacity="0.22" stroke-dasharray="10 10" />
+  <circle cx="256" cy="256" r="134" fill="none" stroke="#38BDF8" stroke-width="3" opacity="0.45" />
+
+  <!-- Lower acoustic wave interference arc (amber #F59E0B, particle motion accent) -->
+  <path d="M 106 334 C 154 294, 206 376, 256 334 C 306 292, 358 374, 406 334"
+        fill="none" stroke="#F59E0B" stroke-width="7" stroke-linecap="round" opacity="0.92" />
+  <path d="M 134 366 C 174 338, 216 394, 256 366 C 296 338, 338 394, 378 366"
+        fill="none" stroke="#38BDF8" stroke-width="4.5" stroke-linecap="round" opacity="0.55" />
+
+  <!-- Bold minimalist M acoustic crest monogram (reads crisply at 32px & 1024px) -->
+  <path d="M 132 296 L 132 162 L 256 260 L 380 162 L 380 296"
+        fill="none" stroke="#FAFAFA" stroke-width="24" stroke-linecap="round" stroke-linejoin="round" />
+
+  <!-- Hydrophone / vector source nodes on the M peaks & center -->
+  <circle cx="132" cy="162" r="11" fill="#38BDF8" />
+  <circle cx="380" cy="162" r="11" fill="#38BDF8" />
+  <circle cx="256" cy="260" r="13" fill="#F59E0B" stroke="#09090B" stroke-width="4" />
+
+  <!-- Top acoustic pulse arc above center -->
+  <path d="M 214 134 A 56 56 0 0 1 298 134" fill="none" stroke="#38BDF8" stroke-width="6" stroke-linecap="round" opacity="0.9" />
+  <path d="M 188 108 A 92 92 0 0 1 324 108" fill="none" stroke="#38BDF8" stroke-width="4" stroke-linecap="round" opacity="0.45" />
+</svg>
