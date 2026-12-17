@@ -8,6 +8,8 @@
   <img src="https://img.shields.io/badge/ecosystem-8%20Repositories-0F0F12?style=flat-square&labelColor=09090B&color=10B981" alt="8 Repositories" />
 </p>
 
+> **Read the Full Scientific Whitepaper, Mathematical Derivations & Architecture Decision Records (ADRs):** [**`https://mariphony.github.io`**](https://mariphony.github.io)
+
 **Mariphony** is an open-source, research-grade marine bioacoustics and ocean sound engineering ecosystem spanning `< $250` 4-channel vector-sensor hardware, ISO 18405 / Hybrid Millidecade Spectra (HMD) standards, 2D Gaussian-beam & Pekeris propagation solvers, calibrated uncertainty AI, Sobol-analyzed PCoD digital twins, and NOAA/NMFS (2024) v3.0 regulatory policy tools. Every equation, schema, firmware packet, and UI readout is unit-tested in CI with zero placeholder stubs.
 
 ---
