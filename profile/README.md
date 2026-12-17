@@ -34,16 +34,16 @@
 
 ## The 8-Repository Ecosystem (`v0.2.0`)
 
-| Repository | Marine Bioacoustics Gap Solved | Interface / Port | Core v0.2.0 Capabilities |
-| :--- | :--- | :--- | :--- |
-| [**`mariphony-spec`**](https://github.com/Mariphony/mariphony-spec) | Fragmented schemas & inconsistent units | Python / CLI | ISO 18405:2017 units, HMD SoundCoop schema, Ocean Sound EOV, 100% branch coverage |
-| [**`mariphony-physics`**](https://github.com/Mariphony/mariphony-physics) | Tank artifacts, particle motion & 2D propagation | FastAPI `:8000` | 2D Gaussian Beam Ray Tracer, Pekeris normal modes, Munk/thermocline SSP, pH absorption |
-| [**`mariphony-vault`**](https://github.com/Mariphony/mariphony-vault) | Offline WAV silos & defense data sanitization | FastAPI `:8001` / CLI | HMD converter (Zarr/CSV), 5 public connectors (NOAA/MBARI/ReefSet/Watkins/ShipsEar), `DEFENSE_SANITIZED` |
-| [**`mariphony-ai`**](https://github.com/Mariphony/mariphony-ai) | Overconfident logits & domain-shifted ML | FastAPI `:8002` / CLI | Temperature Scaling + MC-Dropout `is_ood_mystery`, SI-SDR / ECE benchmarks, `safetensors`, INT8 ONNX |
-| [**`mariphony-twin`**](https://github.com/Mariphony/mariphony-twin) | AIS-only noise maps & unquantified PCoD risk | FastAPI `:8003` | AIS CSV/GeoJSON ingest, ray-traced footprints, PCoD Sobol `S_i`/`S_Ti`, 4-tier food-web cascade |
-| [**`mariphony-policy`**](https://github.com/Mariphony/mariphony-policy) | Pressure-only legacy marine noise regulation | FastAPI `:8004` | NMFS (2024) v3.0 & Southall (2019) `W_aud(f)`, Rulebook `2026.1`, slowdowns, EIA, BACI reefs |
-| [**`mariphony-hw`**](https://github.com/Mariphony/mariphony-hw) | High-cost recorders lacking vector sensing | KiCad 8 / C11 / CAD | `< $250` 4-ch KiCad PCB, STM32U5/ESP32-S3 DMA HAL, 50B LoRa/Iridium packet, GUM `k=2` uncertainty |
-| [**`mariphony-studio`**](https://github.com/Mariphony/mariphony-studio) | Disconnected scripts & ad-hoc plotting | React `:5173` / Docker | Unified `#09090B` instrument cockpit (Three.js, MapLibre, ECharts) orchestrating all 5 APIs |
+| Repository | Marine Bioacoustics Gap Solved | Interface / Port | Core v0.2.0 Capabilities | Zenodo Concept DOI |
+| :--- | :--- | :--- | :--- | :--- |
+| [**`mariphony-spec`**](https://github.com/Mariphony/mariphony-spec) | Fragmented schemas & inconsistent units | Python / CLI | ISO 18405:2017 units, HMD SoundCoop schema, Ocean Sound EOV, 100% branch coverage | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25317141.svg)](https://doi.org/10.5281/zenodo.25317141) |
+| [**`mariphony-physics`**](https://github.com/Mariphony/mariphony-physics) | Tank artifacts, particle motion, 2D rays & 3D localization | FastAPI `:8000` | 2D Gaussian Beam Ray Tracer, Pekeris modes, Vector-Sensor 3D DOA, GCC-PHAT & 3D TDOA (GDOP) | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25317145.svg)](https://doi.org/10.5281/zenodo.25317145) |
+| [**`mariphony-vault`**](https://github.com/Mariphony/mariphony-vault) | Offline WAV silos & defense data sanitization | FastAPI `:8001` / CLI | HMD converter (Zarr/CSV), 5 public connectors (NOAA/MBARI/ReefSet/Watkins/ShipsEar), `DEFENSE_SANITIZED` | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25317149.svg)](https://doi.org/10.5281/zenodo.25317149) |
+| [**`mariphony-ai`**](https://github.com/Mariphony/mariphony-ai) | Overconfident logits & domain-shifted ML | FastAPI `:8002` / CLI | Temperature Scaling + MC-Dropout `is_ood_mystery`, SI-SDR / ECE benchmarks, `safetensors`, INT8 ONNX | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25317151.svg)](https://doi.org/10.5281/zenodo.25317151) |
+| [**`mariphony-twin`**](https://github.com/Mariphony/mariphony-twin) | AIS-only noise maps & unquantified PCoD risk | FastAPI `:8003` | AIS CSV/GeoJSON ingest, ray-traced footprints, PCoD Sobol `S_i`/`S_Ti`, 4-tier food-web cascade | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25317157.svg)](https://doi.org/10.5281/zenodo.25317157) |
+| [**`mariphony-policy`**](https://github.com/Mariphony/mariphony-policy) | Pressure-only legacy marine noise regulation | FastAPI `:8004` | NMFS (2024) v3.0 & Southall (2019) `W_aud(f)`, localization-to-corridor slowdowns (`2σ` padded), EIA, BACI reefs | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25317159.svg)](https://doi.org/10.5281/zenodo.25317159) |
+| [**`mariphony-hw`**](https://github.com/Mariphony/mariphony-hw) | High-cost recorders lacking vector sensing | KiCad 8 / C11 / CAD | `< $250` 4-ch KiCad PCB, C11 active-intensity bearing + DMA HAL, 50B LoRa/Iridium packet, GUM `k=2` uncertainty | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25317161.svg)](https://doi.org/10.5281/zenodo.25317161) |
+| [**`mariphony-studio`**](https://github.com/Mariphony/mariphony-studio) | Disconnected scripts & ad-hoc plotting | React `:5173` / Docker | Unified `#09090B` instrument cockpit (Three.js, MapLibre, ECharts, DOA/TDOA view) orchestrating all 5 APIs | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25317163.svg)](https://doi.org/10.5281/zenodo.25317163) |
 
 ---
 
